@@ -1,0 +1,1 @@
+freqtrade download-data --exchange binance --pairs SOL/USDT --trading-mode spot
